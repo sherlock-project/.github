@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://sherlockproject.xyz">
+<a href="https://sherlockproject.org">
   <img src="https://assets.sherlockproject.xyz/sherlock-logo.png" alt="Sherlock Project">
 </a>
 
@@ -9,10 +9,10 @@
 **Hunt down social media accounts by username across 400+ social networks.**
 
 
-[Homepage](https://sherlockproject.xyz)&nbsp;&nbsp;•&nbsp;&nbsp;
-[Documentation](https://sherlockproject.xyz/installation)&nbsp;&nbsp;•&nbsp;&nbsp;
-[Usage](https://sherlockproject.xyz/usage)&nbsp;&nbsp;•&nbsp;&nbsp;
-[Contributing](https://sherlockproject.xyz/contribute)
+[Homepage](https://docs.sherlockproject.org)&nbsp;&nbsp;•&nbsp;&nbsp;
+[Documentation](https://docs.sherlockproject.org/installation)&nbsp;&nbsp;•&nbsp;&nbsp;
+[Usage](https://docs.sherlockproject.org/usage)&nbsp;&nbsp;•&nbsp;&nbsp;
+[Contributing](https://docs.sherlockproject.org/contribute)
 
 </div>
 
